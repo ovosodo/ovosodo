@@ -1,16 +1,16 @@
-## Hi there 👋
+# Andrea Giarrizzo
 
-<!--
-**ovosodo/ovosodo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I work on arcade emulation and light gun projects.
 
-Here are some ideas to get you started:
+## Golfing Greats (Konami, 1991) in MAME
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm working on two fixes for this game, both currently under review:
+
+- **Ball lie detection** ([mamedev/mame#17181](https://github.com/mamedev/mame/pull/17181)): fixes wrong terrain readings, such as water being detected while the ball is on the green.
+- **K053260 sound chip** ([mamedev/mame#17182](https://github.com/mamedev/mame/pull/17182)): fixes the missing music at the start of a hole.
+
+Thanks to Jotego, whose [jtcores](https://github.com/jotego/jtcores) FPGA work was the reference for the ball lie fix.
+
+## OpenCam Border Lightgun
+
+[Turn an ordinary webcam into a light gun](https://github.com/ovosodo/OpenCam-Border-Lightgun), using a white border on screen for absolute aiming. Windows, Python and OpenCV.
