@@ -11,6 +11,10 @@ I'm working on two fixes for this game, both currently under review:
 
 Thanks to Jotego, whose [jtcores](https://github.com/jotego/jtcores) FPGA work was the reference for the ball lie fix.
 
+## OpenCam
+
+[Turn an ordinary webcam into an absolute pointer](https://github.com/ovosodo/OpenCam): a white border on screen + a homography = the point the camera aims at. A small Python library, with examples, to use in any project.
+
 ## OpenCam Border Lightgun
 
-[Turn an ordinary webcam into a light gun](https://github.com/ovosodo/OpenCam-Border-Lightgun), using a white border on screen for absolute aiming. Windows, Python and OpenCV.
+[Turn an ordinary webcam into a light gun](https://github.com/ovosodo/OpenCam-Border-Lightgun), using a white border on screen for absolute aiming. Windows, Python and OpenCV. Built on the OpenCam idea.
